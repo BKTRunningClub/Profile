@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BKT Runners — Kita Lari, Kita Happy</title>
+<meta name="description" content="BKT Runners is a running community in East Jakarta, based at the East Flood Canal pedestrian. Open to distance runners of all paces. Est. March 22nd 2017.">
+<meta name="theme-color" content="#d31f26">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BKT Runners — Kita Lari, Kita Happy">
+<meta property="og:description" content="Running community in East Jakarta. Open to distance runners of all paces.">
+<meta property="og:image" content="assets/img/hero-group.jpg">
+<link rel="icon" type="image/png" href="assets/img/runner-icon.png">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.preloader{display:none!important}.js-hide{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#welcome">Skip to content</a>
+
+<!-- PRELOADER -->
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <div class="preloader__count"><span id="count">0</span><small>%</small></div>
+    <div class="preloader__track"><i id="preBar"></i><img id="preRunner" src="assets/img/runner-icon.png" alt=""></div>
+    <p>Kita lari, kita happy</p>
+  </div>
+</div>
+
+<!-- SCROLL PROGRESS: runner on the track -->
+<div class="progress" aria-hidden="true">
+  <i class="progress__bar" id="progBar"></i>
+  <img class="progress__runner" id="progRunner" src="assets/img/runner-icon.png" alt="">
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#home" aria-label="BKT Running Division — home">
+    <img src="assets/img/runner-icon.png" alt="">
+    <span>BKT Running<br>Division</span>
+  </a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#mission">Mission</a>
+    <a href="#community">Community</a>
+    <a href="#collab">Collaboration</a>
+    <a class="btn btn--sm" href="#join" data-magnetic>Join the run</a>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i></button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero__bg" id="heroBg">
+    <img src="assets/img/hero-group.jpg" alt="BKT Runners community posing together with the club flag">
+  </div>
+  <div class="hero__shade"></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="hero__vertical" aria-hidden="true">RUNNING</div>
+
+  <div class="hero__content">
+    <p class="eyebrow eyebrow--light"><span class="dot"></span> Running community · East Jakarta · 2026</p>
+    <h1 class="hero__title">
+      <span class="line"><span>Kita lari,</span></span>
+      <span class="line"><span class="red">Kita happy</span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lead">Running community located at East Flood Canal pedestrian. Open to distance runners of all paces.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#join" data-magnetic>Join the run</a>
+        <a class="btn btn--ghost" href="#collab" data-magnetic>See collaborations</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 200 200" class="badge__ring">
+      <defs><path id="circ" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+      <text><textPath href="#circ">EAST JAKARTA · EST. 2017 · BKT RUNNERS · THRU RIVERS FLOW AND BRIDGES LOW ·</textPath></text>
+    </svg>
+    <img src="assets/img/emblem.png" alt="">
+  </div>
+
+  <div class="scrollcue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  <a class="hero__handle" href="https://www.instagram.com/bkt.runners/" target="_blank" rel="noopener">@BKT.RUNNERS</a>
+</section>
+
+<!-- MARQUEE -->
+<section class="marquee marquee--red" aria-hidden="true">
+  <div class="marquee__track" data-marquee data-speed="1.1">
+    <span>Kita lari <b>✦</b> Kita happy <b>✦</b> Thru rivers flow and bridges low <b>✦</b> All paces <b>✦</b> </span>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section class="welcome section" id="welcome">
+  <div class="wrap welcome__grid">
+    <div class="welcome__media">
+      <figure class="reveal-img" data-reveal="clip">
+        <img src="assets/img/welcome.jpg" alt="BKT Runners members gathering at a cafe for a talk" data-parallax="0.06" loading="lazy">
+      </figure>
+      <span class="block-red" data-reveal="up"></span>
+      <a class="roundbtn" href="#about" data-magnetic aria-label="Read more about us"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="welcome__text">
+      <p class="eyebrow"><span class="dot"></span> Welcome</p>
+      <h2 class="display" data-split>Message</h2>
+      <p class="lit" data-lit><strong>Welcome to BKT Runners Community!</strong> Running is more than just a sport — it is a way to build discipline and consistency in our lives. Through every step, we learn to understand our own abilities, respect our limits, and grow stronger at our own pace.</p>
+      <p class="lit" data-lit>At BKT Runners Community, we believe that knowing yourself is the key to becoming a better runner and a better person. Let’s move forward together, support one another, and enjoy the journey — one run at a time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats__grid">
+    <div class="stat" data-reveal="up"><b data-count="2017" data-nocomma>0</b><span>Established · March 22nd</span></div>
+    <div class="stat" data-reveal="up"><b data-count="1" data-suffix="K+">0</b><span>Instagram followers</span></div>
+    <div class="stat" data-reveal="up"><b data-count="115" data-suffix="+">0</b><span>Posts on Instagram</span></div>
+    <div class="stat" data-reveal="up"><b data-count="12" data-suffix="+">0</b><span>Collaboration partners</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <p class="eyebrow"><span class="dot"></span> About</p>
+      <h2 class="display" data-split>Running<br>Community</h2>
+      <p class="since" data-reveal="up">Est. March 22nd 2017</p>
+      <blockquote class="vision" data-reveal="up">“To become a leading running community in East Jakarta that promotes health, happiness, and positive running experiences.”</blockquote>
+      <div class="where" data-reveal="up">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg>
+        <div><b>Where we run</b><span>East Flood Canal pedestrian (Banjir Kanal Timur), East Jakarta</span></div>
+      </div>
+    </div>
+    <div class="about__collage">
+      <figure class="c1 reveal-img" data-reveal="clip"><img src="assets/img/about-lane.jpg" alt="Runners on the shaded canal lane" data-parallax="0.08" loading="lazy"></figure>
+      <figure class="c2 reveal-img" data-reveal="clip"><img src="assets/img/about-trees.jpg" alt="Group photo under tall trees" data-parallax="-0.05" loading="lazy"></figure>
+      <figure class="c3 reveal-img" data-reveal="clip"><img src="assets/img/about-path.jpg" alt="Members running together along the path" data-parallax="0.04" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="mission" id="mission">
+  <div class="mission__bg"><img src="assets/img/mission.jpg" alt="" data-parallax="0.12" loading="lazy"></div>
+  <div class="wrap mission__inner">
+    <p class="eyebrow eyebrow--light"><span class="dot"></span> Our target</p>
+    <h2 class="display display--light" data-split>Mission</h2>
+    <div class="pillars">
+      <article class="pillar" data-reveal="up" data-tilt>
+        <span class="pillar__n">01</span>
+        <h3>Level Up Branding</h3>
+        <p>Socmed Activation</p>
+      </article>
+      <article class="pillar" data-reveal="up" data-tilt style="--d:.12s">
+        <span class="pillar__n">02</span>
+        <h3>Collaboration</h3>
+        <p>Business Partnership</p>
+      </article>
+      <article class="pillar" data-reveal="up" data-tilt style="--d:.24s">
+        <span class="pillar__n">03</span>
+        <h3>Training Program</h3>
+        <p>Strength Training, Speed Session, Endurance</p>
+        <ul class="tags"><li>Strength</li><li>Speed</li><li>Endurance</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why section" id="community">
+  <div class="wrap why__grid">
+    <div class="why__media">
+      <a class="runner runner--a" href="https://www.instagram.com/ghusyafa_hj/" target="_blank" rel="noopener" data-reveal="up" data-tilt data-cursor="IG">
+        <img src="assets/img/runner-ghusyafa.jpg" alt="Runner @ghusyafa_hj" loading="lazy"><span>@ghusyafa_hj</span>
+      </a>
+      <a class="runner runner--b" href="https://www.instagram.com/aabagus1808/" target="_blank" rel="noopener" data-reveal="up" data-tilt data-cursor="IG" style="--d:.15s">
+        <img src="assets/img/runner-aabagus.jpg" alt="Runner @aabagus1808" loading="lazy"><span>@aabagus1808</span>
+      </a>
+    </div>
+    <div class="why__text">
+      <p class="eyebrow"><span class="dot"></span> Why choose</p>
+      <h2 class="display" data-split>Our<br>Community?</h2>
+
+      <div class="why__block" data-reveal="up">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></div>
+        <div>
+          <h3>Social Media · East Jakarta</h3>
+          <ul class="checks">
+            <li>115 posts on Instagram</li>
+            <li>1K followers on Instagram</li>
+            <li>Many collaboration events</li>
+            <li>TikTok</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="why__block" data-reveal="up" style="--d:.12s">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 14c2.6 0 4.2 1.8 4.2 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div>
+          <h3>The People</h3>
+          <ul class="checks">
+            <li>Certified Coach</li>
+            <li>World Major Marathon Runner</li>
+            <li>Active Influencer</li>
+            <li>Nice People</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL US -->
+<section class="special section section--dark" id="team">
+  <div class="wrap special__grid">
+    <div class="special__text">
+      <p class="eyebrow eyebrow--light"><span class="dot"></span> Special</p>
+      <h2 class="display display--light" data-split>Us</h2>
+      <p data-reveal="up">One of the strengths of BKT Runners is the diversity and experience of its members. Within BKT Runners, many runners actively participate in running competitions, both at national and international levels. This creates an inspiring environment where members can learn from each other, share experiences, and continuously improve their performance.</p>
+      <p class="more" data-reveal="up">and Many More…</p>
+    </div>
+    <div class="special__grid-photos">
+      <figure data-reveal="up" data-tilt><img src="assets/img/member-5.jpg" alt="BKT Runner in a trail race" loading="lazy"></figure>
+      <figure data-reveal="up" data-tilt style="--d:.08s"><img src="assets/img/member-2.jpg" alt="BKT Runner holding the Indonesian flag at a world major marathon" loading="lazy"></figure>
+      <figure data-reveal="up" data-tilt style="--d:.16s"><img src="assets/img/member-1.jpg" alt="BKT Runner checking his watch mid-race" loading="lazy"></figure>
+      <figure data-reveal="up" data-tilt style="--d:.08s"><img src="assets/img/member-6.jpg" alt="BKT Runner on a city marathon course" loading="lazy"></figure>
+      <figure data-reveal="up" data-tilt style="--d:.16s"><img src="assets/img/member-4.jpg" alt="BKT Runner racing past a yellow barrier" loading="lazy"></figure>
+      <figure data-reveal="up" data-tilt style="--d:.24s"><img src="assets/img/member-3.jpg" alt="Two BKT Runners racing in bright kit" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- COLLAB -->
+<section class="collab" id="collab">
+  <div class="collab__head wrap">
+    <p class="eyebrow eyebrow--light"><span class="dot"></span> Running</p>
+    <h2 class="display display--light" data-split>Collaboration</h2>
+    <p class="collab__sub" data-reveal="up">Brands, cafés and events that have run with us. Together we turn every Sunday route into a shared experience.</p>
+  </div>
+
+  <div class="brandwall" aria-label="Brands and events we have collaborated with">
+    <div class="marquee__track brandrow" data-marquee data-speed="0.8">
+      <span><i>Agreya Coffee</i><i>Nosuga Coffee</i><i>Sunset Run SPARK</i><i>Justisia Half Marathon</i><i>Ngadem Coffee</i><i>Bloomed Coffee</i></span>
+    </div>
+    <div class="marquee__track brandrow brandrow--alt" data-marquee data-speed="-0.8">
+      <span><i>Padu Padan Coffee</i><i>Doublic Eats</i><i>Jakarta Running Festival</i><i>Le Victoria Coffee</i><i>Teman Jalan Panjang</i><i>Mbok Ndoro</i></span>
+    </div>
+  </div>
+
+  <!-- Pinned horizontal gallery -->
+  <div class="hgallery" id="hgallery">
+    <div class="hgallery__sticky">
+      <div class="hgallery__label" aria-hidden="true">Photo<br>Gallery</div>
+      <div class="hgallery__track" id="hTrack">
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-agreya-1.jpg" alt="BKT Runners at Agreya Coffee" loading="lazy"><figcaption><b>Agreya Coffee</b><span>@AgreyaCoffee</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-agreya-2.jpg" alt="Group photo in front of Agreya Coffee" loading="lazy"><figcaption><b>Agreya Coffee</b><span>@AgreyaCoffee</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-nosuga.jpg" alt="BKT Runners at Nosuga Coffee" loading="lazy"><figcaption><b>Nosuga Coffee</b><span>@NosugaCoffee</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-sunsetrun.jpg" alt="BKT Runners at the Sunset Run SPARK tent" loading="lazy"><figcaption><b>Sunset Run SPARK</b><span>@SunsetRunSPARK</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-justisia.jpg" alt="BKT Runners at Justisia Half Marathon" loading="lazy"><figcaption><b>Justisia Half Marathon</b><span>@JustisiaHalfMarathon</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-ngadem.jpg" alt="BKT Runner at Ngadem Coffee" loading="lazy"><figcaption><b>Ngadem Coffee</b><span>@NgademCoffee</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-bloomed.jpg" alt="BKT Runners at Bloomed Coffee" loading="lazy"><figcaption><b>Bloomed Coffee</b><span>@BloomedCoffee</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-padupadan.jpg" alt="BKT Runners at Padu Padan Coffee" loading="lazy"><figcaption><b>Padu Padan Coffee</b><span>@PaduPadanCoffee</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-doublic.jpg" alt="BKT Runners at Doublic Eats with the club flag" loading="lazy"><figcaption><b>Doublic Eats</b><span>@Doublic.eats</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-jrf.jpg" alt="BKT Runners at Jakarta Running Festival" loading="lazy"><figcaption><b>Jakarta Running Festival</b><span>@JAkartaRunningFestival</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-levictoria.jpg" alt="BKT Runners at Le Victoria Coffee" loading="lazy"><figcaption><b>Le Victoria Coffee</b><span>@LeVictoriaCoffee</span></figcaption></figure>
+        <figure class="gcard gcard--low" data-cursor="Run"><img src="assets/img/collab-temanjalan.jpg" alt="BKT Runners at Teman Jalan Panjang" loading="lazy"><figcaption><b>Teman Jalan Panjang</b><span>@TemanJalanPanjang</span></figcaption></figure>
+        <figure class="gcard" data-cursor="Run"><img src="assets/img/collab-mboknd.jpg" alt="BKT Runners at Mbok Ndoro" loading="lazy"><figcaption><b>Mbok Ndoro</b><span>@MbokNdoro</span></figcaption></figure>
+        <div class="gcard gcard--end"><b>Your brand<br>next?</b><a class="btn" href="https://www.instagram.com/bkt.runners/" target="_blank" rel="noopener">Let’s collaborate</a></div>
+      </div>
+      <div class="hgallery__bar" aria-hidden="true"><i id="hBar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="join" id="join">
+  <div class="marquee marquee--ink" aria-hidden="true">
+    <div class="marquee__track" data-marquee data-speed="-1.2"><span>All paces <b>✦</b> All distances <b>✦</b> One community <b>✦</b> </span></div>
+  </div>
+  <div class="wrap join__inner">
+    <p class="eyebrow eyebrow--ink"><span class="dot"></span> Join us</p>
+    <h2 class="join__title" data-split>Run with us.</h2>
+    <p class="join__lead" data-reveal="up">Open to distance runners of all paces. Find us at the East Flood Canal pedestrian — follow <b>@bkt.runners</b> on Instagram for the next run.</p>
+    <div class="join__cta" data-reveal="up">
+      <a class="btn btn--ink" href="https://www.instagram.com/bkt.runners/" target="_blank" rel="noopener" data-magnetic>Follow @bkt.runners</a>
+      <a class="btn btn--ghost-ink" href="#home" data-magnetic>Back to top ↑</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER / THANK YOU -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__thanks">
+      <h2 class="footer__h">Thank you</h2>
+      <p class="footer__tag">Kita lari, kita happy</p>
+      <p class="footer__sub">Represent our social culture on healthy lifestyle.</p>
+    </div>
+    <figure class="footer__photo reveal-img" data-reveal="clip"><img src="assets/img/thanks.jpg" alt="BKT Runners relaxing together after a run" loading="lazy"></figure>
+  </div>
+  <div class="wrap footer__bar">
+    <div class="footer__brand"><img src="assets/img/emblem.png" alt="BKT Runners Jakarta emblem"><span>BKT Running Division<br><em>Thru rivers flow and bridges low.</em></span></div>
+    <div class="footer__links">
+      <a href="https://www.instagram.com/bkt.runners/" target="_blank" rel="noopener">Instagram @bkt.runners</a>
+      <a href="#about">About</a><a href="#mission">Mission</a><a href="#collab">Collaboration</a>
+    </div>
+    <p class="footer__copy">© 2026 BKT Runners. All rights reserved.</p>
+  </div>
+  <div class="footer__giant" aria-hidden="true">BKT RUNNERS</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
