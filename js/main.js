@@ -95,8 +95,9 @@
       var t0 = performance.now(), dur = reduced ? 1 : 2200;
       (function tick(t) {
         var k = clamp((t - t0) / dur, 0, 1), v = to * (k === 1 ? 1 : 1 - Math.pow(2, -10 * k));
-        var n = Math.round(v);
-        el.textContent = (plain ? String(n) : n.toLocaleString('en-US')) + (k === 1 ? suf : '');
+        var dec = parseInt(el.dataset.decimals || '0', 10);
+        var n = dec ? v.toFixed(dec) : Math.round(v);
+        el.textContent = (plain ? String(n) : Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec })) + suf;
         if (k < 1) requestAnimationFrame(tick);
       })(t0);
     });
