@@ -91,13 +91,13 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       var el = e.target; cio.unobserve(el);
-      var to = parseFloat(el.dataset.count), suf = el.dataset.suffix || '', plain = el.hasAttribute('data-nocomma');
+      var to = parseFloat(el.dataset.count), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '', plain = el.hasAttribute('data-nocomma');
       var t0 = performance.now(), dur = reduced ? 1 : 2200;
       (function tick(t) {
         var k = clamp((t - t0) / dur, 0, 1), v = to * (k === 1 ? 1 : 1 - Math.pow(2, -10 * k));
         var dec = parseInt(el.dataset.decimals || '0', 10);
         var n = dec ? v.toFixed(dec) : Math.round(v);
-        el.textContent = (plain ? String(n) : Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec })) + suf;
+        el.textContent = pre + (plain ? String(n) : Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec })) + suf;
         if (k < 1) requestAnimationFrame(tick);
       })(t0);
     });
